@@ -31,7 +31,7 @@
     <h1>Deep Haul</h1>
     <p class="sub">Extracción marítima en primera persona · versión de prueba para Windows</p>
 
-    <p><a class="boton" href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3">Descargar la v0.4 (5 trozos, 660 MB)</a></p>
+    <p><a class="boton" href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae">Descargar la v0.5 (5 trozos, 759 MB)</a></p>
 
     <div class="aviso">
       <strong>Es una versión de prueba, no el juego final.</strong> Puede tener errores y cambiar de un día para otro.
@@ -40,11 +40,11 @@
 
     <h2>Cómo instalarlo (4 pasos)</h2>
     <ol>
-      <li>En la página de la v0.4, baja los <strong>5 trozos</strong> (<code>.zip.001</code> a <code>.zip.005</code>) y
+      <li>En la página de la v0.5, baja los <strong>5 trozos</strong> (<code>.zip.001</code> a <code>.zip.005</code>) y
         <code>JUNTAR_Y_DESCOMPRIMIR.bat</code>, todos a <strong>la misma carpeta</strong>.</li>
       <li>Doble clic en <code>JUNTAR_Y_DESCOMPRIMIR.bat</code>: comprueba, junta y descomprime. Si algo no coincide, se para y lo dice.
         No usa Internet y no borra nada sin preguntarte.</li>
-      <li>Abre la carpeta <code>DeepHaul_demo_d1fb4aa3</code> y haz doble clic en <code>MENU.bat</code>.</li>
+      <li>Abre la carpeta <code>DeepHaul_demo_95c7b7ae</code> y haz doble clic en <code>MENU.bat</code>.</li>
       <li>Si Windows avisa de que los programas no están firmados («Windows protegió su PC»), es normal en una prueba: «Más información»
         y «Ejecutar de todas formas» solo si quieres continuar.</li>
     </ol>
@@ -52,23 +52,25 @@
     <details>
       <summary>Alternativa manual (3 órdenes, sin el .bat)</summary>
       <p>Abre <code>cmd</code> en la carpeta con los 6 archivos y ejecuta:</p>
-<pre>copy /b DeepHaul_demo_d1fb4aa3.zip.001+DeepHaul_demo_d1fb4aa3.zip.002+DeepHaul_demo_d1fb4aa3.zip.003+DeepHaul_demo_d1fb4aa3.zip.004+DeepHaul_demo_d1fb4aa3.zip.005 DeepHaul_demo_d1fb4aa3.zip
-certutil -hashfile DeepHaul_demo_d1fb4aa3.zip SHA256
-tar -xmf DeepHaul_demo_d1fb4aa3.zip</pre>
-      <p>La segunda orden debe mostrar <code>db09cf90b052b36043e0cfe188d58955c8ac6b6df4ed1cf33f3dc4a5edc19c90</code>.
+<pre>copy /b DeepHaul_demo_95c7b7ae.zip.001+DeepHaul_demo_95c7b7ae.zip.002+DeepHaul_demo_95c7b7ae.zip.003+DeepHaul_demo_95c7b7ae.zip.004+DeepHaul_demo_95c7b7ae.zip.005 DeepHaul_demo_95c7b7ae.zip
+certutil -hashfile DeepHaul_demo_95c7b7ae.zip SHA256
+tar -xmf DeepHaul_demo_95c7b7ae.zip</pre>
+      <p>La segunda orden debe mostrar <code>fba6e301c38225a1e87ff57f14d92301e0a04e9b9947e7831b0b397d556ea310</code>.
         Los SHA-256 de cada trozo están en el <a href="https://github.com/RumboTeam/deephaul-demo#descarga" rel="noreferrer">README</a>.</p>
     </details>
 
     <h2>Antes de jugar</h2>
     <ul>
-      <li>Requiere Windows 10 u 11 de 64 bits; unos 3 GB libres mientras descomprimes, después unos 1 GB.</li>
+      <li>Requiere Windows 10 u 11 de 64 bits; unos 3 GB libres mientras descomprimes, después unos 1,2 GB.</li>
       <li><strong>Jugar con amigos por internet</strong> (MULTIJUGADOR → CREAR SALA / UNIRSE) es experimental y no está probado entre dos redes:
         para probar el juego, mejor en solitario.</li>
       <li>Hay modelos hechos con Higgsfield y sonidos con ElevenLabs (inteligencia artificial); los créditos completos están en el
         <a href="https://github.com/RumboTeam/deephaul-demo#cr%C3%A9ditos-y-procedencia" rel="noreferrer">README</a>.</li>
     </ul>
 
-    <h2>Versión anterior</h2>
+    <h2>Versiones anteriores</h2>
+    <p><a href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3">v0.4</a>: 5 trozos y su propio
+      <code>JUNTAR_Y_DESCOMPRIMIR.bat</code> (los SHA-256 están en su página).</p>
     <p><a href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.1-23b054f5">v0.1</a>: un solo archivo
       (<code>DeepHaul_demo_23b054f5.zip</code>, 660 MB). Descomprímelo y abre <code>MENU.bat</code>.<br>
       <small>SHA-256: <code>0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb</code></small></p>

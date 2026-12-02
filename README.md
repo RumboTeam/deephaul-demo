@@ -6,27 +6,58 @@ cambios de un día para otro. No es el juego final.
 
 ## Descarga
 
-Ve a **Releases** (a la derecha de esta página) y baja el archivo `DeepHaul_demo_23b054f5.zip` (unos 660 MB).
+**Última versión: v0.4** (build `acumulada_d1fb4aa3`; compilación de desarrollo, con la marca «Development Build» en pantalla).
+Va en **5 trozos de unos 132 MB** más un pequeño programa que los junta, porque el archivo único de 660 MB no se puede subir a
+GitHub de forma fiable desde el equipo del autor.
 
-- SHA-256 del zip: `0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb`
-- Versión de la build: `acumulada_23b054f5 (Unity 6000.3.23f1; compilación de desarrollo, con la marca «Development Build» en pantalla)`
+1. En la [página de la v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3), baja los 5 trozos
+   (`DeepHaul_demo_d1fb4aa3.zip.001` a `.005`) y `JUNTAR_Y_DESCOMPRIMIR.bat`, **todos a la misma carpeta**.
+2. Haz doble clic en `JUNTAR_Y_DESCOMPRIMIR.bat`: comprueba cada trozo, los junta y descomprime el juego. Si algo no coincide,
+   se para y lo dice. No usa Internet y no borra nada sin preguntarte.
+3. Al terminar, abre la carpeta `DeepHaul_demo_d1fb4aa3` y haz doble clic en `MENU.bat`.
+4. Si Windows muestra «Windows protegió su PC» (el `.bat` y el juego no están firmados digitalmente), elige «Más información» y
+   «Ejecutar de todas formas» solo si quieres continuar.
+
+**Alternativa manual** (si prefieres no usar el `.bat`): abre `cmd` en la carpeta con los 6 archivos y ejecuta estas 3 órdenes.
+
+```
+copy /b DeepHaul_demo_d1fb4aa3.zip.001+DeepHaul_demo_d1fb4aa3.zip.002+DeepHaul_demo_d1fb4aa3.zip.003+DeepHaul_demo_d1fb4aa3.zip.004+DeepHaul_demo_d1fb4aa3.zip.005 DeepHaul_demo_d1fb4aa3.zip
+certutil -hashfile DeepHaul_demo_d1fb4aa3.zip SHA256
+tar -xmf DeepHaul_demo_d1fb4aa3.zip
+```
+
+La segunda orden muestra el SHA-256 del zip completo: debe ser el de la tabla de abajo. Si `tar` no existe en tu Windows, haz clic
+derecho sobre el zip y «Extraer todo».
+
+| Archivo | SHA-256 |
+|---|---|
+| `DeepHaul_demo_d1fb4aa3.zip` (los 5 trozos juntos, 660 061 906 bytes) | `db09cf90b052b36043e0cfe188d58955c8ac6b6df4ed1cf33f3dc4a5edc19c90` |
+| `DeepHaul_demo_d1fb4aa3.zip.001` | `bc5e98e7922514e4caae192b38e2103d04344902f86fdde7505f6c7e1932ffdf` |
+| `DeepHaul_demo_d1fb4aa3.zip.002` | `03d007e29380835a3c1832fbff480ce3af5a469ff0eb67a65bf0142bac611d7b` |
+| `DeepHaul_demo_d1fb4aa3.zip.003` | `2694739323f5cda2301a95cd0f69f4ba3ed16bd7647eac32440d30c6fcfeb635` |
+| `DeepHaul_demo_d1fb4aa3.zip.004` | `59879314fbcc1de6192ad2367c98deb157b4238d9461252c253c241d1c718e02` |
+| `DeepHaul_demo_d1fb4aa3.zip.005` | `edb92d57651d3c9d6917d5a93d7a2ce7a4586c63810e598f3829178358a641f8` |
+| `JUNTAR_Y_DESCOMPRIMIR.bat` | `d965c960d338051478544e76c7a3069c4773d057028dee0f3f7786b82b418eea` |
+
+**Versión anterior (v0.1, un solo archivo):** [`DeepHaul_demo_23b054f5.zip`](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.1-23b054f5)
+(660 MB; SHA-256 `0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb`). Descomprímelo y abre `MENU.bat`.
 
 ## Requisitos
 
 - Windows 10 u 11, 64 bits.
 - Tarjeta gráfica y memoria mínimas: no documentado (no hay una lista de equipos probados). El juego trae varios niveles de calidad.
-- Unos 1 GB libres en disco al descomprimir.
+- Unos 3 GB libres en disco mientras descomprimes (los trozos, el zip juntado y el juego); después puedes borrar los trozos y el
+  zip y quedan unos 1 GB.
 
 ## Cómo jugar
 
-1. Descomprime el zip en una carpeta tuya (no lo ejecutes desde dentro del zip).
-2. Haz doble clic en `MENU.bat`: abre el menú principal (Jugar solo, Multijugador, Opciones). Los controles están en
-   `CONTROLES.txt` y `CONTROLES_EXPEDICION.txt`, dentro de la carpeta.
-3. Si Windows muestra un aviso de SmartScreen («Windows protegió su PC»), es porque el juego no está firmado digitalmente:
-   decide tú si quieres continuar con «Más información» y «Ejecutar de todas formas».
-4. Si el Firewall de Windows pregunta por la red, puedes decir que no: para jugar solo no hace falta.
+Abre `MENU.bat`: muestra el menú principal (Jugar solo, Multijugador, Opciones). Los controles están en `CONTROLES.txt` y
+`CONTROLES_EXPEDICION.txt`, dentro de la carpeta del juego. Si el Firewall de Windows pregunta por la red, puedes decir que no:
+para jugar solo no hace falta.
 
-Las partidas se guardan **en tu propio PC**, en archivos `.json` junto al juego (en la carpeta donde lo descomprimas), y las opciones (gráficos, sonido, teclas) en el registro de Windows de tu usuario. El juego no envía tus partidas a ningún servidor nuestro. Para borrar una partida, borra su `.json`.
+Las partidas se guardan **en tu propio PC**, en archivos `.json` junto al juego (en la carpeta donde lo descomprimas), y las opciones
+(gráficos, sonido, teclas) en el registro de Windows de tu usuario. El juego no envía tus partidas a ningún servidor nuestro.
+Para borrar una partida, borra su `.json`.
 
 ## Jugar con amigos por internet: en pausa
 

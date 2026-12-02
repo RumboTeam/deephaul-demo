@@ -7,18 +7,22 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <style>
-    :root { --fondo:#0f1a22; --texto:#e8e1d2; --suave:#9fb0b8; --acento:#e0a458; }
+    :root { --fondo:#0f1a22; --texto:#e8e1d2; --suave:#9fb0b8; --acento:#e0a458; --caja:#1b2a35; }
     html, body { margin:0; padding:0; background:var(--fondo); color:var(--texto);
       font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.55; }
-    main { max-width:640px; margin:0 auto; padding:48px 20px 64px; }
+    main { max-width:680px; margin:0 auto; padding:48px 20px 64px; }
     h1 { font-size:2.2rem; margin:0 0 4px; letter-spacing:.02em; }
+    h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--acento); }
     .sub { color:var(--suave); margin:0 0 28px; }
     a.boton { display:inline-block; background:var(--acento); color:#1b1206; padding:14px 22px; border-radius:8px;
       font-weight:700; text-decoration:none; }
-    a.boton:focus-visible { outline:3px solid #fff; outline-offset:3px; }
-    .aviso { border-left:4px solid var(--acento); padding:4px 14px; margin:28px 0; color:var(--suave); }
-    ul { padding-left:20px; } li { margin:6px 0; }
-    code { background:#1b2a35; padding:1px 6px; border-radius:4px; }
+    a.boton:focus-visible, a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+    a { color:var(--acento); }
+    .aviso { border-left:4px solid var(--acento); padding:4px 14px; margin:24px 0; color:var(--suave); }
+    ol, ul { padding-left:22px; } li { margin:7px 0; }
+    code { background:var(--caja); padding:1px 6px; border-radius:4px; word-break:break-all; }
+    pre { background:var(--caja); padding:12px 14px; border-radius:6px; overflow-x:auto; font-size:.85rem; }
+    details { margin:12px 0; } summary { cursor:pointer; color:var(--acento); }
     small { color:var(--suave); }
   </style>
 </head>
@@ -27,24 +31,47 @@
     <h1>Deep Haul</h1>
     <p class="sub">Extracción marítima en primera persona · versión de prueba para Windows</p>
 
-    <p><a class="boton" href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.1-23b054f5">Descargar la versión de prueba (660 MB)</a></p>
+    <p><a class="boton" href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3">Descargar la v0.4 (5 trozos, 660 MB)</a></p>
 
     <div class="aviso">
       <strong>Es una versión de prueba, no el juego final.</strong> Puede tener errores y cambiar de un día para otro.
       Tus partidas se guardan en tu propio PC.
     </div>
 
+    <h2>Cómo instalarlo (4 pasos)</h2>
+    <ol>
+      <li>En la página de la v0.4, baja los <strong>5 trozos</strong> (<code>.zip.001</code> a <code>.zip.005</code>) y
+        <code>JUNTAR_Y_DESCOMPRIMIR.bat</code>, todos a <strong>la misma carpeta</strong>.</li>
+      <li>Doble clic en <code>JUNTAR_Y_DESCOMPRIMIR.bat</code>: comprueba, junta y descomprime. Si algo no coincide, se para y lo dice.
+        No usa Internet y no borra nada sin preguntarte.</li>
+      <li>Abre la carpeta <code>DeepHaul_demo_d1fb4aa3</code> y haz doble clic en <code>MENU.bat</code>.</li>
+      <li>Si Windows avisa de que los programas no están firmados («Windows protegió su PC»), es normal en una prueba: «Más información»
+        y «Ejecutar de todas formas» solo si quieres continuar.</li>
+    </ol>
+
+    <details>
+      <summary>Alternativa manual (3 órdenes, sin el .bat)</summary>
+      <p>Abre <code>cmd</code> en la carpeta con los 6 archivos y ejecuta:</p>
+<pre>copy /b DeepHaul_demo_d1fb4aa3.zip.001+DeepHaul_demo_d1fb4aa3.zip.002+DeepHaul_demo_d1fb4aa3.zip.003+DeepHaul_demo_d1fb4aa3.zip.004+DeepHaul_demo_d1fb4aa3.zip.005 DeepHaul_demo_d1fb4aa3.zip
+certutil -hashfile DeepHaul_demo_d1fb4aa3.zip SHA256
+tar -xmf DeepHaul_demo_d1fb4aa3.zip</pre>
+      <p>La segunda orden debe mostrar <code>db09cf90b052b36043e0cfe188d58955c8ac6b6df4ed1cf33f3dc4a5edc19c90</code>.
+        Los SHA-256 de cada trozo están en el <a href="https://github.com/RumboTeam/deephaul-demo#descarga" rel="noreferrer">README</a>.</p>
+    </details>
+
+    <h2>Antes de jugar</h2>
     <ul>
-      <li>Requiere Windows 10 u 11 de 64 bits y unos 1 GB libres.</li>
-      <li>Descomprime el zip y haz doble clic en <code>MENU.bat</code>.</li>
-      <li>Windows puede avisar de que el programa no está firmado: es normal en una prueba.</li>
+      <li>Requiere Windows 10 u 11 de 64 bits; unos 3 GB libres mientras descomprimes, después unos 1 GB.</li>
       <li><strong>Jugar con amigos por internet</strong> (MULTIJUGADOR → CREAR SALA / UNIRSE) es experimental y no está probado entre dos redes:
         para probar el juego, mejor en solitario.</li>
       <li>Hay modelos hechos con Higgsfield y sonidos con ElevenLabs (inteligencia artificial); los créditos completos están en el
         <a href="https://github.com/RumboTeam/deephaul-demo#cr%C3%A9ditos-y-procedencia" rel="noreferrer">README</a>.</li>
     </ul>
 
-    <p><small>SHA-256 del zip: <code>0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb</code></small></p>
+    <h2>Versión anterior</h2>
+    <p><a href="https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.1-23b054f5">v0.1</a>: un solo archivo
+      (<code>DeepHaul_demo_23b054f5.zip</code>, 660 MB). Descomprímelo y abre <code>MENU.bat</code>.<br>
+      <small>SHA-256: <code>0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb</code></small></p>
   </main>
 </body>
 </html>

@@ -6,24 +6,24 @@ cambios de un día para otro. No es el juego final.
 
 ## Descarga
 
-**Última versión: v0.8** (build `acumulada_7fccb1a8`; compilación de desarrollo, con la marca «Development Build» en pantalla).
+**Última versión: v0.9** (build `acumulada_99af1a16`; compilación de desarrollo, con la marca «Development Build» en pantalla).
 Va en **5 trozos de unos 152 MB** más un pequeño programa que los junta, porque el archivo único de 759 MB no se puede subir a
 GitHub de forma fiable desde el equipo del autor.
 
-1. En la [página de la v0.8](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.8-7fccb1a8), baja los 5 trozos
-   (`DeepHaul_demo_7fccb1a8.zip.001` a `.005`) y `JUNTAR_Y_DESCOMPRIMIR.bat`, **todos a la misma carpeta**.
+1. En la [página de la v0.9](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.9-99af1a16), baja los 5 trozos
+   (`DeepHaul_demo_99af1a16.zip.001` a `.005`) y `JUNTAR_Y_DESCOMPRIMIR.bat`, **todos a la misma carpeta**.
 2. Haz doble clic en `JUNTAR_Y_DESCOMPRIMIR.bat`: comprueba cada trozo, los junta y descomprime el juego. Si algo no coincide,
    se para y lo dice. No usa Internet y no borra nada sin preguntarte.
-3. Al terminar, abre la carpeta `DeepHaul_demo_7fccb1a8` y haz doble clic en `MENU.bat`.
+3. Al terminar, abre la carpeta `DeepHaul_demo_99af1a16` y haz doble clic en `MENU.bat`.
 4. Si Windows muestra «Windows protegió su PC» (el `.bat` y el juego no están firmados digitalmente), elige «Más información» y
    «Ejecutar de todas formas» solo si quieres continuar.
 
 **Alternativa manual** (si prefieres no usar el `.bat`): abre `cmd` en la carpeta con los 6 archivos y ejecuta estas 3 órdenes.
 
 ```
-copy /b DeepHaul_demo_7fccb1a8.zip.001+DeepHaul_demo_7fccb1a8.zip.002+DeepHaul_demo_7fccb1a8.zip.003+DeepHaul_demo_7fccb1a8.zip.004+DeepHaul_demo_7fccb1a8.zip.005 DeepHaul_demo_7fccb1a8.zip
-certutil -hashfile DeepHaul_demo_7fccb1a8.zip SHA256
-tar -xmf DeepHaul_demo_7fccb1a8.zip
+copy /b DeepHaul_demo_99af1a16.zip.001+DeepHaul_demo_99af1a16.zip.002+DeepHaul_demo_99af1a16.zip.003+DeepHaul_demo_99af1a16.zip.004+DeepHaul_demo_99af1a16.zip.005 DeepHaul_demo_99af1a16.zip
+certutil -hashfile DeepHaul_demo_99af1a16.zip SHA256
+tar -xmf DeepHaul_demo_99af1a16.zip
 ```
 
 La segunda orden muestra el SHA-256 del zip completo: debe ser el de la tabla de abajo. Si `tar` no existe en tu Windows, haz clic
@@ -31,15 +31,15 @@ derecho sobre el zip y «Extraer todo».
 
 | Archivo | SHA-256 |
 |---|---|
-| `DeepHaul_demo_7fccb1a8.zip` (los 5 trozos juntos, 758 894 523 bytes) | `13fe65713de22b76a5d1bb226255a5e8b2c9780cc7ce498d436a2f2514b9cf6c` |
-| `DeepHaul_demo_7fccb1a8.zip.001` | `bed601717a141f4f13f286c4afb669b226acf22c3db778d19bab29d04bb06d70` |
-| `DeepHaul_demo_7fccb1a8.zip.002` | `bdf1146ab67ef83d214a979a33ce9e4061a2ba457b56f04cc371cd6b63b4caec` |
-| `DeepHaul_demo_7fccb1a8.zip.003` | `a767db6c5d07447ef670c06a47e0e2bb25177fdec0b5b6671e9f87e3f867b4cf` |
-| `DeepHaul_demo_7fccb1a8.zip.004` | `cd8de06ff3544a03ba8c96b3cefcce495e6dbc3167a12b281bba64fb12f2ebf1` |
-| `DeepHaul_demo_7fccb1a8.zip.005` | `303e1b8c1a8e133af0b5ed469a9ad083dfc6420291646c662ccf0c512fd16c12` |
-| `JUNTAR_Y_DESCOMPRIMIR.bat` | `ddb9b2c48b023694716987eadb49f483cfabb253940f571aa926d477099ddf21` |
+| `DeepHaul_demo_99af1a16.zip` (los 5 trozos juntos, 758 893 726 bytes) | `cdee2db57f1653f392fcbd65fa1a455a7d1ce5e4d317dd0ec798cbd5403db81f` |
+| `DeepHaul_demo_99af1a16.zip.001` | `a66a1b31fa0592423c01c1b9560f2d513bf2ea159b51f0f9d264e9ae139f5fce` |
+| `DeepHaul_demo_99af1a16.zip.002` | `f1a6f087cce1f59f8592a5f2dff35779d015211e71cef1cb9df7e70c41294c83` |
+| `DeepHaul_demo_99af1a16.zip.003` | `b8d8e0bbdc126ac7ca7a960dca75f93d96031e2dfacf6c56f7800a706de30acc` |
+| `DeepHaul_demo_99af1a16.zip.004` | `d24ae19ecb94661b63661823cc21e79b5d45bba6e19fa6a03c08d98c131ae949` |
+| `DeepHaul_demo_99af1a16.zip.005` | `d839e72cb65e60a40883965c89cd3b3b06d87d7c493323f7910bdde3c56c94eb` |
+| `JUNTAR_Y_DESCOMPRIMIR.bat` | `0ab2de43278708a6e2897b248792f57c3d37333bf69d2080979d1c6f0f9a01b1` |
 
-**Versiones anteriores:** la [v0.7](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.7-141657a3), la [v0.6](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.6-a123eeae), la [v0.5](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae) y la [v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3) (cada una en 5 trozos con
+**Versiones anteriores:** la [v0.8](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.8-7fccb1a8), la [v0.7](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.7-141657a3), la [v0.6](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.6-a123eeae), la [v0.5](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae) y la [v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3) (cada una en 5 trozos con
 su propio `JUNTAR_Y_DESCOMPRIMIR.bat` y los SHA-256 en su página), y la v0.1, un solo archivo:
 [`DeepHaul_demo_23b054f5.zip`](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.1-23b054f5)
 (660 MB; SHA-256 `0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb`). Descomprímelo y abre `MENU.bat`.

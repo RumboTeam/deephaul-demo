@@ -19,7 +19,7 @@ Se baja en **un solo archivo** (790 MB): [**Descargar DeepHaul_demo_c7548e28.zip
 
 | Archivo | SHA-256 |
 |---|---|
-| `DeepHaul_demo_c7548e28.zip` (790 490 431 bytes) | `72ebc638c244f825b060617324f3a1c73339c631f864a600927574f68aa3dafe` |
+| `DeepHaul_demo_c7548e28.zip` (790 494 703 bytes) | `85651189326b0e91fff86c48383c96359a4d23a27c510b7a86c371788692398b` |
 
 **Versiones anteriores:** la [v0.16](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.16-301afa71) (un solo archivo), la [v0.15](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.15-bae2e2f8), la [v0.14](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.14-27a68456), la [v0.13](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.13-e5147b55), la [v0.12](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.12-29bdca44), la [v0.11](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.11-760ce318), la [v0.10](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.10-8c1f79f5), la [v0.9](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.9-99af1a16), la [v0.8](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.8-7fccb1a8), la [v0.7](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.7-141657a3), la [v0.6](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.6-a123eeae), la [v0.5](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae) y la [v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3) (cada una en 5 trozos con
 su propio `JUNTAR_Y_DESCOMPRIMIR.bat` y los SHA-256 en su página), y la v0.1, un solo archivo:

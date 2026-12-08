@@ -6,20 +6,22 @@ cambios de un día para otro. No es el juego final.
 
 ## Descarga
 
-**Última versión: v0.16** (build `acumulada_301afa71`; compilación de desarrollo, con la marca «Development Build» en pantalla).
-Se baja en **un solo archivo** (764 MB): [**Descargar DeepHaul_demo_301afa71.zip**](https://github.com/RumboTeam/deephaul-demo/releases/download/v0.16-301afa71/DeepHaul_demo_301afa71.zip).
+**Última versión: v0.17** (build `acumulada_c7548e28`; compilación de desarrollo, con la marca «Development Build» en pantalla).
+Se baja en **un solo archivo** (790 MB): [**Descargar DeepHaul_demo_c7548e28.zip**](https://github.com/RumboTeam/deephaul-demo/releases/download/v0.17-c7548e28/DeepHaul_demo_c7548e28.zip).
 
 1. Descarga el archivo.
-2. Clic derecho sobre él → **«Extraer todo»**.
-3. Abre la carpeta `DeepHaul_demo_301afa71` y haz doble clic en `MENU.bat`.
-4. Si Windows muestra «Windows protegió su PC» (el juego no está firmado digitalmente), elige «Más información» y
+2. Antes de extraerlo, clic derecho sobre el ZIP → **Propiedades** → marca **«Desbloquear»** y acepta. El «Control inteligente de aplicaciones» de
+   Windows puede bloquear el juego igualmente, porque no está firmado; no está demostrado que «Desbloquear» baste.
+3. Clic derecho sobre él → **«Extraer todo»**.
+4. Abre la carpeta `DeepHaul_demo_c7548e28` y haz doble clic en `MENU.bat`.
+5. Si Windows muestra «Windows protegió su PC» (el juego no está firmado digitalmente), elige «Más información» y
    «Ejecutar de todas formas» solo si quieres continuar.
 
 | Archivo | SHA-256 |
 |---|---|
-| `DeepHaul_demo_301afa71.zip` (763 596 273 bytes) | `f90ad2dc9af99fc3c635fbefb484637b4aa318474e28ca75818426eef3f324e6` |
+| `DeepHaul_demo_c7548e28.zip` (790 490 431 bytes) | `72ebc638c244f825b060617324f3a1c73339c631f864a600927574f68aa3dafe` |
 
-**Versiones anteriores:** la [v0.15](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.15-bae2e2f8), la [v0.14](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.14-27a68456), la [v0.13](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.13-e5147b55), la [v0.12](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.12-29bdca44), la [v0.11](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.11-760ce318), la [v0.10](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.10-8c1f79f5), la [v0.9](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.9-99af1a16), la [v0.8](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.8-7fccb1a8), la [v0.7](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.7-141657a3), la [v0.6](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.6-a123eeae), la [v0.5](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae) y la [v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3) (cada una en 5 trozos con
+**Versiones anteriores:** la [v0.16](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.16-301afa71) (un solo archivo), la [v0.15](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.15-bae2e2f8), la [v0.14](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.14-27a68456), la [v0.13](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.13-e5147b55), la [v0.12](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.12-29bdca44), la [v0.11](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.11-760ce318), la [v0.10](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.10-8c1f79f5), la [v0.9](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.9-99af1a16), la [v0.8](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.8-7fccb1a8), la [v0.7](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.7-141657a3), la [v0.6](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.6-a123eeae), la [v0.5](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae) y la [v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3) (cada una en 5 trozos con
 su propio `JUNTAR_Y_DESCOMPRIMIR.bat` y los SHA-256 en su página), y la v0.1, un solo archivo:
 [`DeepHaul_demo_23b054f5.zip`](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.1-23b054f5)
 (660 MB; SHA-256 `0eb40809482f33cae7f41a74dbb76783443638a363618de77dd2717efc653ceb`). Descomprímelo y abre `MENU.bat`.
@@ -40,10 +42,11 @@ Las partidas se guardan **en tu propio PC**, en archivos `.json` junto al juego 
 (gráficos, sonido, teclas) en el registro de Windows de tu usuario. El juego no envía tus partidas a ningún servidor nuestro.
 Para borrar una partida, borra su `.json`.
 
-## Jugar con amigos por internet: en pausa
+## Jugar con amigos: experimental
 
-El modo para jugar entre amigos por internet (en el menú, **MULTIJUGADOR → CREAR SALA / UNIRSE**) es **experimental y no está
-probado entre dos redes distintas**. Su desarrollo está en pausa. Para probar el juego, es mejor hacerlo **en solitario**.
+El modo para jugar con amigos (en el menú, **MULTIJUGADOR → CREAR SALA / UNIRSE**) es **experimental**: esta versión no se ha probado
+entre dos ordenadores ni con una sala por internet. **Los dos jugadores necesitan la misma versión** (la v0.17 no sirve para jugar con la v0.16).
+Quien crea la sala le pasa el código al otro.
 
 ## Créditos y procedencia
 
@@ -52,6 +55,8 @@ registro de procedencia del proyecto.
 
 **Generado con inteligencia artificial**
 - Modelos 3D, imágenes y texturas: generados con **Higgsfield** (que usa modelos de terceros, por ejemplo Meshy para imagen a 3D).
+- Cascos de **El Junco, La Sonda y La Centinela** y sus miniaturas: generados con **ComfyUI** en el PC del autor, con **FLUX.2 klein** y **Qwen3**
+  (imagen) y **TRELLIS.2** (modelo 3D, que usa el codificador **DINOv3** de Meta).
 - Sonidos y música: generados con **ElevenLabs** (la música, con ElevenLabs Music).
 - El código y las herramientas del proyecto se han escrito con ayuda de **Claude** (Anthropic).
 

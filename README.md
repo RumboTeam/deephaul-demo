@@ -7,7 +7,7 @@ cambios de un día para otro. No es el juego final.
 ## Descarga
 
 **Última versión: v0.17** (build `acumulada_c7548e28`; compilación de desarrollo, con la marca «Development Build» en pantalla).
-Se baja en **un solo archivo** (790 MB): [**Descargar DeepHaul_demo_c7548e28.zip**](https://github.com/RumboTeam/deephaul-demo/releases/download/v0.17-c7548e28/DeepHaul_demo_c7548e28.zip).
+Se baja en **un solo archivo** (791 MB): [**Descargar DeepHaul_demo_c7548e28.zip**](https://github.com/RumboTeam/deephaul-demo/releases/download/v0.17-c7548e28/DeepHaul_demo_c7548e28.zip).
 
 1. Descarga el archivo.
 2. Antes de extraerlo, clic derecho sobre el ZIP → **Propiedades** → marca **«Desbloquear»** y acepta. El «Control inteligente de aplicaciones» de
@@ -19,7 +19,7 @@ Se baja en **un solo archivo** (790 MB): [**Descargar DeepHaul_demo_c7548e28.zip
 
 | Archivo | SHA-256 |
 |---|---|
-| `DeepHaul_demo_c7548e28.zip` (790 494 703 bytes) | `85651189326b0e91fff86c48383c96359a4d23a27c510b7a86c371788692398b` |
+| `DeepHaul_demo_c7548e28.zip` (790 504 339 bytes) | `f877c9905b5e1e50b87e2d96738956f52ec181e941748066757f9186ae980a58` |
 
 **Versiones anteriores:** la [v0.16](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.16-301afa71) (un solo archivo), la [v0.15](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.15-bae2e2f8), la [v0.14](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.14-27a68456), la [v0.13](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.13-e5147b55), la [v0.12](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.12-29bdca44), la [v0.11](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.11-760ce318), la [v0.10](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.10-8c1f79f5), la [v0.9](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.9-99af1a16), la [v0.8](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.8-7fccb1a8), la [v0.7](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.7-141657a3), la [v0.6](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.6-a123eeae), la [v0.5](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.5-95c7b7ae) y la [v0.4](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.4-d1fb4aa3) (cada una en 5 trozos con
 su propio `JUNTAR_Y_DESCOMPRIMIR.bat` y los SHA-256 en su página), y la v0.1, un solo archivo:
@@ -66,8 +66,9 @@ registro de procedencia del proyecto.
 - **Crest Ocean System** (Wave Harmonic y colaboradores): licencia MIT.
 - **FishNet** (FirstGearGames): licencia propia del autor, incluida en el proyecto; **FishyUnityTransport** (Alven): licencia MIT.
 - Tipografía **Cinzel** (menú principal): SIL Open Font License 1.1.
-- Los textos completos de las licencias de FishyUnityTransport, de Netcode for GameObjects (Unity) y de Cinzel vienen dentro del zip
-  (`LICENCIAS-TERCEROS.txt` y `LICENCIAS-FUENTES.txt`).
+- Dentro del zip, en los archivos `LICENCIAS-*`, vienen los textos de licencia de Crest, FishNet y sus componentes, FishyUnityTransport,
+  Netcode for GameObjects (Unity), Newtonsoft.Json, websocket-sharp y unity-websocket-webgl (con Apache 2.0), Roslyn y las bibliotecas
+  de .NET, y Cinzel. De **SynapseSocket**, incluido con FishNet, no hemos encontrado un texto de licencia propio.
 - Motor: **Unity 6** y sus paquetes oficiales (Input System, Burst, Collections, Mathematics, Splines, Post Processing, UGUI).
 
 ## Aviso

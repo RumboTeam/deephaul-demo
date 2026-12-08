@@ -7,31 +7,21 @@ cambios de un día para otro. No es el juego final.
 ## Descarga
 
 **Última versión: v0.16** (build `acumulada_301afa71`; compilación de desarrollo, con la marca «Development Build» en pantalla).
-Va en **5 trozos de unos 153 MB** más un pequeño programa que los junta, porque el archivo único de 764 MB no se puede subir a
-GitHub de forma fiable desde el equipo del autor.
+Se baja en **un solo archivo** (764 MB): [**Descargar DeepHaul_demo_301afa71.zip**](https://github.com/RumboTeam/deephaul-demo/releases/download/v0.16-301afa71/DeepHaul_demo_301afa71.zip).
 
-1. En la [página de la v0.16](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.16-301afa71), baja los 5 trozos
-   (`DeepHaul_demo_301afa71.zip.001` a `.005`) y `JUNTAR_Y_DESCOMPRIMIR.bat`, **todos a la misma carpeta**.
-2. Haz doble clic en `JUNTAR_Y_DESCOMPRIMIR.bat`: comprueba cada trozo, los junta y descomprime el juego. Si algo no coincide,
-   se para y lo dice. No usa Internet y no borra nada sin preguntarte.
-3. Al terminar, abre la carpeta `DeepHaul_demo_301afa71` y haz doble clic en `MENU.bat`.
-4. Si Windows muestra «Windows protegió su PC» (el `.bat` y el juego no están firmados digitalmente), elige «Más información» y
+1. Descarga el archivo.
+2. Clic derecho sobre él → **«Extraer todo»**.
+3. Abre la carpeta `DeepHaul_demo_301afa71` y haz doble clic en `MENU.bat`.
+4. Si Windows muestra «Windows protegió su PC» (el juego no está firmado digitalmente), elige «Más información» y
    «Ejecutar de todas formas» solo si quieres continuar.
 
-**Alternativa manual** (si prefieres no usar el `.bat`): abre `cmd` en la carpeta con los 6 archivos y ejecuta estas 3 órdenes.
-
-```
-copy /b DeepHaul_demo_301afa71.zip.001+DeepHaul_demo_301afa71.zip.002+DeepHaul_demo_301afa71.zip.003+DeepHaul_demo_301afa71.zip.004+DeepHaul_demo_301afa71.zip.005 DeepHaul_demo_301afa71.zip
-certutil -hashfile DeepHaul_demo_301afa71.zip SHA256
-tar -xmf DeepHaul_demo_301afa71.zip
-```
-
-La segunda orden muestra el SHA-256 del zip completo: debe ser el de la tabla de abajo. Si `tar` no existe en tu Windows, haz clic
-derecho sobre el zip y «Extraer todo».
+**Si la descarga única se corta**, la misma versión está en 5 trozos en la
+[página de la v0.16](https://github.com/RumboTeam/deephaul-demo/releases/tag/v0.16-301afa71): baja `.zip.001` a `.005` y
+`JUNTAR_Y_DESCOMPRIMIR.bat` a la misma carpeta y haz doble clic en el `.bat`.
 
 | Archivo | SHA-256 |
 |---|---|
-| `DeepHaul_demo_301afa71.zip` (los 5 trozos juntos, 763 596 273 bytes) | `f90ad2dc9af99fc3c635fbefb484637b4aa318474e28ca75818426eef3f324e6` |
+| `DeepHaul_demo_301afa71.zip` (763 596 273 bytes) | `f90ad2dc9af99fc3c635fbefb484637b4aa318474e28ca75818426eef3f324e6` |
 | `DeepHaul_demo_301afa71.zip.001` | `9f0f2c1b96d8a72d03724081b898b21a92a39f427d30e84c7228aec18dc5cfd9` |
 | `DeepHaul_demo_301afa71.zip.002` | `9ccfce2f847fa3fb80169449bb5aad0899a94eb7aef2bd1e89c6bc35d33f28e2` |
 | `DeepHaul_demo_301afa71.zip.003` | `a9b13206f36a05de9b14460005bc85987d3205a98288d832d54d64699e09ae37` |
@@ -48,8 +38,7 @@ su propio `JUNTAR_Y_DESCOMPRIMIR.bat` y los SHA-256 en su página), y la v0.1, u
 
 - Windows 10 u 11, 64 bits.
 - Tarjeta gráfica y memoria mínimas: no documentado (no hay una lista de equipos probados). El juego trae varios niveles de calidad.
-- Unos 3 GB libres en disco mientras descomprimes (los trozos, el zip juntado y el juego); después puedes borrar los trozos y el
-  zip y quedan unos 1,2 GB.
+- Unos 2 GB libres en disco mientras descomprimes; después puedes borrar el zip y quedan unos 1,2 GB.
 
 ## Cómo jugar
 
